@@ -1,1 +1,6 @@
-import axios from "axios";const baseURL = 'http://localhost:3000'export const api = axios.create({    baseURL})export default baseURL
+import axios from "axios";
+const baseURL = 'http://localhost:3100'
+export const api = axios.create({
+    baseURL
+})
+export default baseURL
