@@ -1,0 +1,1 @@
+import { Ticket, ShoppingBag } from "lucide-react";export const userMenu = [    { to: "/pelanggan", icon: ShoppingBag, label: "Beli Produk" },    { to: "/pelanggan/riwayat", icon: Ticket, label: "Daftar Pesanan" },];

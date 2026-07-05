@@ -1,0 +1,1 @@
+import { ArrowBigDownIcon, Clapperboard, Ticket } from "lucide-react";export const adminMenu = [    { to: "/admin", icon: ArrowBigDownIcon, label: "Dashboard" },    { to: "/admin/produk", icon: Clapperboard, label: "Katalog Produk" },    { to: "/admin/pesanan", icon: Ticket, label: "Pesanan" },];export type IMenu = typeof adminMenu[0]
